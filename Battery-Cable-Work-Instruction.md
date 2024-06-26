@@ -5,7 +5,7 @@ This is a place to store documentation for this repository. JLW is testing using
 Battery Cable Work Instructions:
 
 
-Qty:		Materials: 
+Qty:            Materials:
 8.75in+	        4AWG RED flexible battery cable
 8.75in+	        4AWG BLACK flexible battery cable
 2		4AWG SB120 terminals
