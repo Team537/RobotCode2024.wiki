@@ -20,8 +20,8 @@ After that, you have to add all of the cameras you want this <code> RobotVision 
 ```java
 RobotVision robotVision = new RobotVision.Builder()
    .addLimelightCamera(limelight3g)
-   .addPhotonVisionCamera(VisionConstants.USB_2M_GS_CAMERA_NAME, VisionConstants.USB_2M_GS_CAMERA_OFFSET,
-            VisionConstants.APRIL_TAG_PIPELINE);
+   .addPhotonVisionCamera(VisionConstants.COLOR_CAMERA_NAME, VisionConstants.COLOR_CAMERA_OFFSET,
+            VisionConstants.COLOR_CAMERA_STARTING_PIPELINE);
 ```
 # Constructors
 # Methods
