@@ -1,0 +1,34 @@
+# Purpose
+<p>
+This class serves as a manager of cameras, running operations that use
+data from multiple cameras to complete tasks.
+</p>
+
+# How to use
+<p> 
+Using <code> RobotVision </code> is incredibly easy. Firstly, you need to create a variable with the <code> RobotVision </code> type and set it equal to a new instance of the RobotVision subclass known as <code> Builder </code>. This will look something similar to the following: 
+</p>
+
+```java
+RobotVision robotVision = new RobotVision.Builder();
+```
+
+<p>
+After that, you have to add all of the cameras you want this <code> RobotVision </code> to manage and use to the <code> Builder </code>. This can be done by using either the <code> addLimelightCamera() </code> or <code> addPhotonVisionCamera() </code> methods. This should look similar to the below example: 
+</p>
+
+```java
+RobotVision robotVision = new RobotVision.Builder()
+   .addLimelightCamera(limelight3g)
+   .addPhotonVisionCamera(VisionConstants.USB_2M_GS_CAMERA_NAME, VisionConstants.USB_2M_GS_CAMERA_OFFSET,
+            VisionConstants.APRIL_TAG_PIPELINE);
+```
+# Constructors
+# Methods
+# Properties
+# Examples
+# Tips and Best Practices
+# Dependencies
+# Version History
+# Author
+# References
