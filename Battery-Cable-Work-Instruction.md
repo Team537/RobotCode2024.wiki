@@ -21,6 +21,8 @@ Qty:            Materials:
 1		Black Terminal Cover
 1		Red Terminal Cover
 
+***
+
 Tools:
 Jonard Large Gauge Wire Stripper
 TEMCO 5Ton Hydraulic Crimper
