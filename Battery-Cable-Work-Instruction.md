@@ -23,7 +23,9 @@ Battery Cable Work Instructions:
 
 
 ***
-![alt text](img/markdown_logo.png "Title Text")
+![alt text1][logo]
+[logo]: img/markdown_logo.png "Title Text"
+
 Tools:
 Jonard Large Gauge Wire Stripper
 TEMCO 5Ton Hydraulic Crimper
