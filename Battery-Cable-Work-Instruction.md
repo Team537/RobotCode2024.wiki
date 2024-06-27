@@ -23,18 +23,16 @@ Battery Cable Work Instructions:
 
 
 ***
-![alt text1][logo]
-[logo]: img/markdown_logo.png "Title Text"
 
 Tools:
-Jonard Large Gauge Wire Stripper
-TEMCO 5Ton Hydraulic Crimper
-Scissors
-Flush Cutters
-Heat Gun or Micro Torch
-Small Flat Blade Screwdriver
-5/32 ball end Hex Wrench
-Large Gauge Wire Cutter
+* Jonard Large Gauge Wire Stripper
+* TEMCO 5Ton Hydraulic Crimper
+* Scissors
+* Flush Cutters
+* Heat Gun or Micro Torch
+* Small Flat Blade Screwdriver
+* 5/32 ball end Hex Wrench
+* Large Gauge Wire Cutter
 
 Instructions:
 Mies-en-plas (prep)
