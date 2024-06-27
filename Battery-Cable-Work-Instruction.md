@@ -6,20 +6,20 @@ Battery Cable Work Instructions:
 
 | Qty | Materials |
 | ---      | ---      |
-| 8.75in+   | 4AWG RED flexible battery cable   |
-| 8.75in+   | 4AWG BLACK flexible battery cable   |
-|   2	|	4AWG SB120 terminals|
+| 8.75in+   | 4AWG RED flexible battery cable|
+| 8.75in+   | 4AWG BLACK flexible battery cable|
+|   2	|	4AWG SB120 terminals |
 |   2	|	4AWG 90deg Ring Terminals|
-|1	|	SB120 RED connector|
-|3in+	|	Red 3/4in dual wall heat shrink tubing|
-|3in+	|	Black 3/4in dual wall heat shrink tubing|
-|2	|	Grasshopper battery nuts pack|
-|2	|	3/4in 10-32 SHCS|
-|1	|	SB120 T-Handle|
-|2	|	1in 10-32 SHCS|
-|2	|	10-32 Low Profile Nyloc Nut|
-|1	|	Black Terminal Cover|
-|1	|	Red Terminal Cover|
+|   1	|	SB120 RED connector  |
+|  3in+	|	Red 3/4in dual wall heat shrink tubing|
+|  3in+	|	Black 3/4in dual wall heat shrink tubing|
+|   2	|	Grasshopper battery nuts pack|
+|   2	|	3/4in 10-32 SHCS     |
+|   1	|	SB120 T-Handle       |
+|   2	|	1in 10-32 SHCS       |
+|   2	|	10-32 Low Profile Nyloc Nut|
+|   1	|	Black Terminal Cover |
+|   1	|	Red Terminal Cover   |
 
 Qty:            Materials:
 8.75in+	        4AWG RED flexible battery cable
