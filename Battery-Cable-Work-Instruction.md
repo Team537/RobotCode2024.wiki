@@ -8,8 +8,8 @@ Battery Cable Work Instructions:
 | ---      | ---      |
 | 8.75in+   | 4AWG RED flexible battery cable   |
 | 8.75in+   | 4AWG BLACK flexible battery cable   |
-|2	|	4AWG SB120 terminals|
-|2	|	4AWG 90deg Ring Terminals|
+|   2	|	4AWG SB120 terminals|
+|   2	|	4AWG 90deg Ring Terminals|
 |1	|	SB120 RED connector|
 |3in+	|	Red 3/4in dual wall heat shrink tubing|
 |3in+	|	Black 3/4in dual wall heat shrink tubing|
