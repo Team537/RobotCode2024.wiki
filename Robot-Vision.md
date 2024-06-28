@@ -5,17 +5,13 @@ data from multiple cameras to complete tasks.
 </p>
 
 # How to use
-<p> 
-Using <code>RobotVision</code> is incredibly easy. Firstly, you need to create a variable with the <code>RobotVision</code> type and set it equal to a new instance of the RobotVision subclass known as <code>Builder</code>. This will look something similar to the following: 
-</p>
+Using `RobotVision` is incredibly easy. Firstly, you need to create a variable with the `RobotVision` type and set it equal to a new instance of the RobotVision subclass known as `Builder`. This will look something similar to the following: 
 
 ```java
 RobotVision robotVision = new RobotVision.Builder();
 ```
 
-<p>
-After that, you have to add all the cameras you want this <code>RobotVision</code> object to manage and use to the <code>Builder</code>. This can be done by using either the <code>addLimelightCamera()</code> or <code>addPhotonVisionCamera()</code> methods. This should look similar to the below example: 
-</p>
+After that, you have to add all the cameras you want this `RobotVision` object to manage and use to the `Builder`. This can be done by using either the `addLimelightCamera()` or `addPhotonVisionCamera()` methods. This should look similar to the below example: 
 
 ```java
 RobotVision robotVision = new RobotVision.Builder()
@@ -24,9 +20,7 @@ RobotVision robotVision = new RobotVision.Builder()
             VisionConstants.COLOR_CAMERA_STARTING_PIPELINE);
 ```
 
-<p>
-Finally, call the <code>build()</code> method. This will return a <code>RobotVision</code> object that manages all of the added camera. If you've followed everything as instructed, your code should look something like this:
-</p>
+Finally, call the `build()` method. This will return a `RobotVision` object that manages all of the added camera. If you've followed everything as instructed, your code should look something like this:
 
 ```java
 RobotVision robotVision = new RobotVision.Builder()
@@ -38,7 +32,18 @@ RobotVision robotVision = new RobotVision.Builder()
 
 # Constructors
 This class has a private constructor that cannot be accessed by anything other than this class' <code>Builder</code> subclass. Information detailing how to create a <code>RobotVision</code> object can be found in the [How to use](#How-to-use) section.
+
 # Methods
+### estimateRobotPose()
+- **Access Modifier:** `public`
+- **Return Type:** `Pose2d` or `Null` if the robot's position cannot be estimated.
+- **Description:** The `estimateRobotPose()` method is a method that can be used to get the vision estimated robot position. It should be noted that the returned value is the average of all managed cameras' estimated positions.
+
+### getDistanceToTag()
+- **Access Modifier:** `public`
+- **Return Type:** [`TagPose3d`]()
+- **Description:**
+
 # Properties
 # Examples
 # Tips and Best Practices
