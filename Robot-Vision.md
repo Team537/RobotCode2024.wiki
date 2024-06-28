@@ -14,7 +14,7 @@ RobotVision robotVision = new RobotVision.Builder();
 ```
 
 <p>
-After that, you have to add all of the cameras you want this <code> RobotVision </code> to manage and use to the <code> Builder </code>. This can be done by using either the <code> addLimelightCamera() </code> or <code> addPhotonVisionCamera() </code> methods. This should look similar to the below example: 
+After that, you have to add all the cameras you want this <code> RobotVision </code> object to manage and use to the <code> Builder </code>. This can be done by using either the <code> addLimelightCamera() </code> or <code> addPhotonVisionCamera() </code> methods. This should look similar to the below example: 
 </p>
 
 ```java
@@ -23,6 +23,19 @@ RobotVision robotVision = new RobotVision.Builder()
    .addPhotonVisionCamera(VisionConstants.COLOR_CAMERA_NAME, VisionConstants.COLOR_CAMERA_OFFSET,
             VisionConstants.COLOR_CAMERA_STARTING_PIPELINE);
 ```
+
+<p>
+Finally, call the <code> build() </code> method. This will return a <code> RobotVision </code> object that manages all of the added camera. If you've followed everything as instructed, your code should look something like this:
+</p>
+
+```java
+RobotVision robotVision = new RobotVision.Builder()
+   .addLimelightCamera(limelight3g)
+   .addPhotonVisionCamera(VisionConstants.COLOR_CAMERA_NAME, VisionConstants.COLOR_CAMERA_OFFSET,
+            VisionConstants.COLOR_CAMERA_STARTING_PIPELINE)
+   .build();
+```
+
 # Constructors
 # Methods
 # Properties
