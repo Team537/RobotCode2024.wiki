@@ -37,7 +37,7 @@ RobotVision robotVision = new RobotVision.Builder()
 ```
 
 # Constructors
-This class has a private constructor that cannot be accessed by anything other than this class' <code>Builder</code> subclass. For information on creating a <code>RobotVision</code> object, please see [How To Use](How-To-Use).
+This class has a private constructor that cannot be accessed by anything other than this class' <code>Builder</code> subclass. For information on creating a <code>RobotVision</code> object, please see the [How To Use](#How-To-Use) section.
 # Methods
 # Properties
 # Examples
