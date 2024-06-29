@@ -44,6 +44,7 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Return Type:** [`TagPose3d`]()
 - **Description:**
 
+### 
 # Properties
 # Examples
 # Tips and Best Practices
