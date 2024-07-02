@@ -39,16 +39,22 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Return Type:** `Pose2d` or `Null` if the robot's position cannot be estimated.
 - **Description:** The `estimateRobotPose()` method is a method that can be used to get the vision estimated robot position. It should be noted that the returned value is the average of all managed cameras' estimated positions.
 
-### getDistanceToTag()
+### getDistanceToTag(`int id`)
 - **Access Modifier:** `public`
-- **Return Type:** [`TagPose3d`]()
+- **Parameters:** 
+  - `id:`
+    - Type: `int`
+    - Description: The ID of the tag you want to get the distance to.
+- **Return Type:** [`TagPose3d`]() or `null` if the tag with the given ID cannot be seen.
 - **Description:**
 
 ### snamshot(```String cameraName```)
 - **Access Modifier:** `public`
 - **Parameters:** 
-  - a
-- **Description:** Takes a photo using the camera with the given name. In order to view to taken photo
+  - `cameraName:`
+    - Type: `String`
+    - Description: The name of the camera you want to take a photo.
+- **Description:** Takes a photo using the camera with the given name.
 
 ### snapshotAll()
 - **Access Modifier:** `public`
