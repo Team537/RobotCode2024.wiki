@@ -44,7 +44,16 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Return Type:** [`TagPose3d`]()
 - **Description:**
 
-### 
+### snamshot(```String cameraName```)
+- **Access Modifier:** `public`
+- **Parameters:** 
+  - a
+- **Description:** Takes a photo using the camera with the given name. In order to view to taken photo
+
+### snapshotAll()
+- **Access Modifier:** `public`
+- **Description:** Takes a photon using all managed cameras. 
+
 # Properties
 # Examples
 # Tips and Best Practices
