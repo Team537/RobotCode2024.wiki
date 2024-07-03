@@ -34,6 +34,7 @@ RobotVision robotVision = new RobotVision.Builder()
 This class has a private constructor that cannot be accessed by anything other than this class' <code>Builder</code> subclass. Information detailing how to create a <code>RobotVision</code> object can be found in the [How to use](#How-to-use) section.
 
 # Methods
+## Public Methods
 ### estimateRobotPose()
 - **Access Modifier:** `public`
 - **Return Type:** `Pose2d` or `Null` if the robot's position cannot be estimated.
@@ -60,6 +61,36 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Access Modifier:** `public`
 - **Description:** Takes a photon using all managed cameras. 
 
+### getPhotonVisionCamera(`String cameraName`)
+- **Access Modifier:** `public`
+- **Parameters:** 
+  - `cameraName:`
+    - Type: `String`
+    - Description: The name of the camera you want to find.
+- **Return Type:** `PhotonVisionCamera` or `Null` if no camera with the given name can be found.
+- **Description:** Looks through all of this `RobotVision` `s managed photon vision cameras for a camera with the given name. Then, if a camera with the given name can be found, it returns that camera. Otherwise it will return null.
+
+### getLimelightCamera(`String cameraName`)
+- - **Access Modifier:** `public`
+- **Parameters:** 
+  - `cameraName:`
+    - Type: `String`
+    - Description: The name of the camera you want to find.
+- **Return Type:** `LimelightCamera` or `Null` if no camera with the given name can be found.
+- **Description:** Looks through all of this `RobotVision` `s managed limelight cameras for a camera with the given name. Then, if a camera with the given name can be found, it is returned. Otherwise it will return null.
+
+## Private Methods
+### validatePhotonTrackedTarget(`PhotonVisionCamera camera`, `int targetId`)
+- **Access Modifier:** `private`
+- **Parameters:** 
+  - `camera:`
+    - Type: `PhotonVisionCamera`
+    - Description: The camera you want to check if can see an ApriLTag with the given ID.
+  - `targetId:`
+    - Type: `int`
+    - Description: The ID of the tag you want to see if the provided camera can see.
+- **Return Type:** `PhotonTrackedTarget` or `null` if the desired AprilTag cannot be seen.
+- **Description:** Checks if the provided camera can see an AprilTag with the given ID. If it can, then it will return a `PhotonTrackedTarget` with the desired tag's data. Otiose this method will return null.
 
 # Properties
 # Examples
