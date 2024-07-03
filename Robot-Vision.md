@@ -34,7 +34,6 @@ RobotVision robotVision = new RobotVision.Builder()
 This class has a private constructor that cannot be accessed by anything other than this class' <code>Builder</code> subclass. Information detailing how to create a <code>RobotVision</code> object can be found in the [How to use](#How-to-use) section.
 
 # Methods
-## Public Methods
 ### estimateRobotPose()
 - **Access Modifier:** `public`
 - **Return Type:** `Pose2d` or `Null` if the robot's position cannot be estimated.
@@ -79,7 +78,6 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Return Type:** `LimelightCamera` or `Null` if no camera with the given name can be found.
 - **Description:** Looks through all of this `RobotVision` `s managed limelight cameras for a camera with the given name. Then, if a camera with the given name can be found, it is returned. Otherwise it will return null.
 
-## Private Methods
 ### validatePhotonTrackedTarget(`PhotonVisionCamera camera`, `int targetId`)
 - **Access Modifier:** `private`
 - **Parameters:** 
@@ -93,6 +91,16 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Description:** Checks if the provided camera can see an AprilTag with the given ID. If it can, then it will return a `PhotonTrackedTarget` with the desired tag's data. Otiose this method will return null.
 
 # Properties
+### photonVisionCameras;
+- **Access Modifier:** private
+- **Type:** ArrayList<PhotonVisionCamera>
+- **Descriptio:** An `ArrayList` that stores all of the `PhotonVisionCamera`s that this RobotVision manages.
+
+### limelightCameras;
+- **Access Modifier:** private
+- **Type:** ArrayList<LimelightCamera>
+- **Descriptio:** An `ArrayList` that stores all of the `LimelightCamera`s that this RobotVision manages.
+
 # Examples
 # Tips and Best Practices
 # Dependencies
