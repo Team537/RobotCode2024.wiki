@@ -105,11 +105,17 @@ This class has a private constructor that cannot be accessed by anything other t
 ### Robot Pose Estimation
 
 ```java
-LimelightCamera limelight3g = new LimelightCamera("limelight", 0, 0, 1, 0);
+
+// Create camera object for all of the robot's cameras so that they can be added to a RobotVision object and used for pose estimation.
+LimelightCamera blackAndWhiteCamera = new LimelightCamera("limelight", 0, 0, 1, 0);
+
+PhotonVisionCamera colorCamera = new PhotonVisionCamera(VisionConstants.COLOR_CAMERA_NAME, VisionConstants.COLOR_CAMERA_OFFSET);
+colorCamera.setPipeline(VisionConstants.COLOR_CAMERA_PIPELINE)
+
+// Create a new RobotVision object to manage all of the above created cameras.
 RobotVision robotVision = new RobotVision.Builder()
-   .addLimelightCamera(limelight3g)
-   .addPhotonVisionCamera(VisionConstants.COLOR_CAMERA_NAME, VisionConstants.COLOR_CAMERA_OFFSET,
-            VisionConstants.COLOR_CAMERA_STARTING_PIPELINE)
+   .addLimelightCamera(blackAndWhiteCamera )
+   .addPhotonVisionCamera(colorCamera)
    .build();
 
 // Create a new Drive Subsystem and pass the RobotVision's "estimateRobotPose()" method so that the robot can account for the vision estimated position.
