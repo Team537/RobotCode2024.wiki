@@ -70,7 +70,7 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Description:** Looks through all of this `RobotVision` `s managed photon vision cameras for a camera with the given name. Then, if a camera with the given name can be found, it returns that camera. Otherwise it will return null.
 
 ### getLimelightCamera(`String cameraName`)
-- - **Access Modifier:** `public`
+- **Access Modifier:** `public`
 - **Parameters:** 
   - `cameraName:`
     - Type: `String`
@@ -101,7 +101,20 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Type:** ArrayList<LimelightCamera>
 - **Descriptio:** An `ArrayList` that stores all of the `LimelightCamera`s that this RobotVision manages.
 
-# Examples
+# Example
+### Robot Pose Estimation
+
+```java
+LimelightCamera limelight3g = new LimelightCamera("limelight", 0, 0, 1, 0);
+RobotVision robotVision = new RobotVision.Builder()
+   .addLimelightCamera(limelight3g)
+   .addPhotonVisionCamera(VisionConstants.COLOR_CAMERA_NAME, VisionConstants.COLOR_CAMERA_OFFSET,
+            VisionConstants.COLOR_CAMERA_STARTING_PIPELINE)
+   .build();
+
+// Create a new Drive Subsystem and pass the RobotVision's "estimateRobotPose()" method so that the robot can account for the vision estimated position.
+private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVision::estimateRobotPose);
+```
 # Tips and Best Practices
 # Dependencies
 # Version History
