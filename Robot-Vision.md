@@ -60,6 +60,7 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Access Modifier:** `public`
 - **Description:** Takes a photon using all managed cameras. 
 
+
 # Properties
 # Examples
 # Tips and Best Practices
