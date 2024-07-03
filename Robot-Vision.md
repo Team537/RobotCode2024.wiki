@@ -1,8 +1,5 @@
 # Purpose
-<p>
-This class serves as a manager of cameras, running operations that use
-data from multiple cameras to complete tasks.
-</p>
+This class serves as a manager of cameras, running operations that use data from multiple cameras to complete tasks.
 
 # How to use
 Using `RobotVision` is incredibly easy. Firstly, you need to create a variable with the `RobotVision` type and set it equal to a new instance of the RobotVision subclass known as `Builder`. This will look something similar to the following: 
