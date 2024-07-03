@@ -91,12 +91,12 @@ This class has a private constructor that cannot be accessed by anything other t
 - **Description:** Checks if the provided camera can see an AprilTag with the given ID. If it can, then it will return a `PhotonTrackedTarget` with the desired tag's data. Otiose this method will return null.
 
 # Properties
-### photonVisionCameras;
+### photonVisionCameras
 - **Access Modifier:** private
 - **Type:** ArrayList<PhotonVisionCamera>
 - **Descriptio:** An `ArrayList` that stores all of the `PhotonVisionCamera`s that this RobotVision manages.
 
-### limelightCameras;
+### limelightCameras
 - **Access Modifier:** private
 - **Type:** ArrayList<LimelightCamera>
 - **Descriptio:** An `ArrayList` that stores all of the `LimelightCamera`s that this RobotVision manages.
