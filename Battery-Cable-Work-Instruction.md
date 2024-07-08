@@ -1,4 +1,4 @@
-# Material
+# Material:
 
 | Qty | Materials |
 | ---      | ---      |
@@ -33,7 +33,7 @@
 
 
 # Instructions:
-Mies-en-plas (prep)
+##Mies-en-plas (prep):
 1. Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
 2. Strip one end of each of the above cables with the Jonard Large Gauge Wire Stripper to a depth of 0.75in from the end.
 3. Strip the opposite end of each cable with the Jonard Large Gauge Wire Stripper to a depth of 0.5in from the end.
@@ -43,7 +43,7 @@ Mies-en-plas (prep)
 6. Install the 4AWG+ dies into the TEMCO 5TON Hydraulic Crimper
 
 
-Cable Fabrication:
+## Cable Fabrication:
 1. Slide the 2 pieces of 1.5in Red or Black Dual Wall Heat Shrink onto the middle of the matching color battery cable.
 2. Place the SB120 4AWG terminal onto the 0.75in stripped end of either the red or black battery cable.
 3. Use the TEMCO 5TON Hydraulic Crimper with 4AWG+ dies to crimp the SB120 terminal onto the 4AWG wire. Crimp in 2 locations on the terminal barrel, one near the terminal entrance and one higher up the barrel but barley overlapping the first. 
@@ -61,7 +61,7 @@ Slide 1 Dual Wall Heat Shrink 1.5in section over the 4AWG 90deg Ring Terminal ba
 Use a Heat Gun on the HIGH setting or a Micro Torch with a minimal sized flame to heat the Dual Wall Heat Shrink and secure/insulate the 4AWG 90deg Ring Terminal joint. The Heat Shrink should not only shrink – but hot glue should melt and secure the heat shrink to the terminal and the wire each. Each end of the Heat Shrink should have hot glue visible attaching it to the battery cable and terminal.
 Install a Red or Black Battery Terminal Cover on the same colored cable on the 90deg. End.
 
-SB120 Assembly:
+## SB120 Assembly:
 Fully insert the BLACK Battery Cable SB120 terminal into the SB120 NEGATIVE (-) side of the SB120 Housing.
 Perform a tug test to verify the terminal if fully seated in the SB120 housing.
 Fully insert the RED Battery Cable SB120 terminal into the SB120 POSITIVE (+) side of the SB120 Housing.
