@@ -1,8 +1,8 @@
-Welcome to the RobotCode2024 wiki!
+# Welcome to the RobotCode2024 wiki!
 
 This is a place to store documentation for this repository. JLW is testing using this feature for information storage on work instructions, robot notes/cad, etc...
 
-Battery Cable Work Instructions:
+## Battery Cable Work Instructions:
 
 | Qty | Materials |
 | ---      | ---      |
@@ -24,7 +24,7 @@ Battery Cable Work Instructions:
 
 ***
 
-Tools:
+### Tools:
 * Jonard Large Gauge Wire Stripper
 * [TEMCO 5Ton Hydraulic Crimper](https://www.amazon.com/dp/B00HJXHX1K?ref=emc_s_m_5_i_atc)
 * Scissors
