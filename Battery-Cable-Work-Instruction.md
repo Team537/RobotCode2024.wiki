@@ -30,6 +30,7 @@ This is a place to store documentation for this repository. JLW is testing using
 * Scissors
 * Flush Cutters
 <img src="https://cdn-shop.adafruit.com/970x728/152-02.jpg"  width="125" height="125">
+
 * Heat Gun or Micro Torch
 * Small Flat Blade Screwdriver
 * 5/32 ball end Hex Wrench
