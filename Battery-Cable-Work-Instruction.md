@@ -27,7 +27,7 @@ This is a place to store documentation for this repository. JLW is testing using
 ### Tools:
 | Tool | Image |
 | ---      | ---      |
-|   Jonard Large Gauge Wire Stripper	|	<img src="https://cdn.mscdirect.com/global/images/ProductImages/5945642-21.jpg"  width="125" height="125">  |
+|   * Jonard Large Gauge Wire Stripper	|	<img src="https://cdn.mscdirect.com/global/images/ProductImages/5945642-21.jpg"  width="125" height="125">  |
 
 * Jonard Large Gauge Wire Stripper
 <img src="https://cdn.mscdirect.com/global/images/ProductImages/5945642-21.jpg"  width="125" height="125">
