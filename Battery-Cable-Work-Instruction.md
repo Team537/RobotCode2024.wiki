@@ -31,7 +31,7 @@ This is a place to store documentation for this repository. JLW is testing using
 |   TEMCO 5Ton Hydraulic Crimper	|	<img src="https://m.media-amazon.com/images/I/6109E1FSW7L.jpg"  width="125" height="125">  |
 |   Scissors	|	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg1bmqy8L8Xo20AKrT465ccJRt6xTOg9FZLA&s"  width="125" height="175">  |
 |   Flush Cutters	|	<img src="https://cdn-shop.adafruit.com/970x728/152-02.jpg"  width="125" height="125">  |
-|   Heat Gun or Micro Torch	|	<img src="https://m.media-amazon.com/images/I/41CoGJDh+xL._AC_UF894,1000_QL80_.jpg"  width="125" height="125"> <img src="https://www.dremel.com/imagestorage/en-us/2200-01-119188-png-16-9-251667_w_3200_h_1600.png"  width="175" height="125">  |
+|   Heat Gun or Micro Torch	|	<img src="https://m.media-amazon.com/images/I/41CoGJDh+xL._AC_UF894,1000_QL80_.jpg"  width="125" height="125"> <img src="https://www.dremel.com/imagestorage/en-us/2200-01-119188-png-16-9-251667_w_3200_h_1600.png"  width="200" height="125">  |
 |   Small Flat Blade Screwdriver	|	<img src="https://www.newark.com/productimages/standard/en_US/5344811.jpg"  width="125" height="125">  |
 |   5/32 ball end Hex Wrench	|	<img src="https://www.micro-tools.com/cdn/shop/products/b16509_248c7b5e-0068-46cc-8a2f-658d11e1d7ff_large.jpg?v=1684454956"  width="125" height="125">  |
 |   Large Gauge Wire Cutter	|	<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4gWahx3kKVFI5zf3NPZk4xbC41HR43VeEh8n3vCHRwqgjmNvdTnUSo4Az5Yu0dFGUI_i6nyycjpjhSyKjaoySards8dmkU0ACQmwTE3B4vba-0VsUc7PY1g&usqp=CAE"  width="125" height="125">  |
