@@ -25,7 +25,9 @@ This is a place to store documentation for this repository. JLW is testing using
 ***
 
 ### Tools:
-|   Jonard Large Gauge Wire Stripper	|	(https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/897/MFG_CST-1900.jpg)   |
+| Tool | Image |
+| ---      | ---      |
+|   Jonard Large Gauge Wire Stripper	|	<img src="https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/897/MFG_CST-1900.jpg"  width="125" height="125">  |
 * Jonard Large Gauge Wire Stripper
 https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/897/MFG_CST-1900.jpg
 * TEMCO 5Ton Hydraulic Crimper
