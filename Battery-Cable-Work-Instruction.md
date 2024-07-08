@@ -26,7 +26,7 @@ Battery Cable Work Instructions:
 
 Tools:
 * Jonard Large Gauge Wire Stripper
-* TEMCO 5Ton Hydraulic Crimper
+* [TEMCO 5Ton Hydraulic Crimper](https://www.amazon.com/TEMCo-Hydraulic-Cable-Crimper-TH0005/dp/B00HJXG3KM)
 * Scissors
 * Flush Cutters
 * Heat Gun or Micro Torch
