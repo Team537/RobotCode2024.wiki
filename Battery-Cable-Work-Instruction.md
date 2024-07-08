@@ -1,8 +1,4 @@
-# Welcome to the RobotCode2024 wiki!
-
-This is a place to store documentation for this repository. JLW is testing using this feature for information storage on work instructions, robot notes/cad, etc...
-
-## Battery Cable Work Instructions:
+# Material
 
 | Qty | Materials |
 | ---      | ---      |
@@ -24,7 +20,7 @@ This is a place to store documentation for this repository. JLW is testing using
 
 ***
 
-### Tools:
+# Tools:
 | Tool | Image |
 | ---      | ---      |
 |   Jonard Large Gauge Wire Stripper	|	<img src="https://cdn.mscdirect.com/global/images/ProductImages/5945642-21.jpg"  width="125" height="125">  |
@@ -37,7 +33,7 @@ This is a place to store documentation for this repository. JLW is testing using
 |   Large Gauge Wire Cutter	|	<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4gWahx3kKVFI5zf3NPZk4xbC41HR43VeEh8n3vCHRwqgjmNvdTnUSo4Az5Yu0dFGUI_i6nyycjpjhSyKjaoySards8dmkU0ACQmwTE3B4vba-0VsUc7PY1g&usqp=CAE"  width="125" height="125">  |
 
 
-Instructions:
+# Instructions:
 Mies-en-plas (prep)
 Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
 ![](https://www.wikihow.com/images/thumb/8/88/Cut-Wire-Step-14.jpg/v4-460px-Cut-Wire-Step-14.jpg.webp)
