@@ -28,7 +28,7 @@ This is a place to store documentation for this repository. JLW is testing using
 * Jonard Large Gauge Wire Stripper
 * [TEMCO 5Ton Hydraulic Crimper](https://www.amazon.com/dp/B00HJXHX1K?ref=emc_s_m_5_i_atc)
 * Scissors
-* Flush Cutters ![](https://cdn-shop.adafruit.com/970x728/152-02.jpg)
+* Flush Cutters <img src="https://cdn-shop.adafruit.com/970x728/152-02.jpg"  width="600" height="300"> ![](https://cdn-shop.adafruit.com/970x728/152-02.jpg)
 * Heat Gun or Micro Torch
 * Small Flat Blade Screwdriver
 * 5/32 ball end Hex Wrench
