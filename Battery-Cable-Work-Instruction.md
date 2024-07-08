@@ -33,7 +33,7 @@
 
 
 # Instructions:
-##Mies-en-plas (prep):
+## Mies-en-plas (prep):
 1. Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
 2. Strip one end of each of the above cables with the Jonard Large Gauge Wire Stripper to a depth of 0.75in from the end.
 3. Strip the opposite end of each cable with the Jonard Large Gauge Wire Stripper to a depth of 0.5in from the end.
