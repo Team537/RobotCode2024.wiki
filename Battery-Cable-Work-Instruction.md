@@ -18,7 +18,6 @@
 |   1	|	Red Terminal Cover   |
 
 
-***
 
 # Tools:
 | Tool | Image |
@@ -35,14 +34,13 @@
 
 # Instructions:
 Mies-en-plas (prep)
-Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
-![](https://www.wikihow.com/images/thumb/8/88/Cut-Wire-Step-14.jpg/v4-460px-Cut-Wire-Step-14.jpg.webp)
-Strip one end of each of the above cables with the Jonard Large Gauge Wire Stripper to a depth of 0.75in from the end.
-Strip the opposite end of each cable with the Jonard Large Gauge Wire Stripper to a depth of 0.5in from the end.
+1. Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
+2. Strip one end of each of the above cables with the Jonard Large Gauge Wire Stripper to a depth of 0.75in from the end.
+3. Strip the opposite end of each cable with the Jonard Large Gauge Wire Stripper to a depth of 0.5in from the end.
 
-Using the Scissors cut qty: 2 Red dual wall heat shrink 1.5in long each.
-Using the Scissors cut qty: 2 Black dual wall heat shrink 1.5in long each.
-Install the 4AWG+ dies into the TEMCO 5TON Hydraulic Crimper
+4. Using the Scissors cut qty: 2 Red dual wall heat shrink 1.5in long each.
+5. Using the Scissors cut qty: 2 Black dual wall heat shrink 1.5in long each.
+6. Install the 4AWG+ dies into the TEMCO 5TON Hydraulic Crimper
 
 
 Cable Fabrication:
