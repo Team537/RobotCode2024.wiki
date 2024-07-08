@@ -26,7 +26,9 @@ This is a place to store documentation for this repository. JLW is testing using
 
 ### Tools:
 * Jonard Large Gauge Wire Stripper
-* [TEMCO 5Ton Hydraulic Crimper](https://www.amazon.com/dp/B00HJXHX1K?ref=emc_s_m_5_i_atc)
+* TEMCO 5Ton Hydraulic Crimper
+<img src="https://m.media-amazon.com/images/I/6109E1FSW7L.jpg"  width="125" height="125">
+
 * Scissors
 * Flush Cutters
 <img src="https://cdn-shop.adafruit.com/970x728/152-02.jpg"  width="125" height="125">
