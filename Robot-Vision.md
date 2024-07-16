@@ -122,7 +122,7 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 # Dependencies
 ### Java
 - Version: 17+
-<p color="red"> Text </p>
+<font color="red"> Text </font>
 # Version History
 # Author
 # References
