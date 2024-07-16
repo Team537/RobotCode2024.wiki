@@ -120,9 +120,14 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 ```
 # Tips and Best Practices
 # Dependencies
+### WPILib
+- **Version:** 2024.3.2+
+- **Use:** WPILib is required in order to access various geometry classes, communicate with SmartDashboard, and make the `RobotVision` class a subsystem through the inheritance of the `SubsystemBase` class.
+
 ### PhotonVision
-- Version: 24.2.0+
-- VendorApp: `https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json`
+- **Version:** 24.2.0+
+- **Use:** Required to preform operations using `PhotonVisionCamera` objects. 
+- **Vendor App:** `https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json`
 
 # Version History
 # Author
