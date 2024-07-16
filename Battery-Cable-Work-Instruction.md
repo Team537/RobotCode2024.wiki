@@ -21,7 +21,7 @@
 
 # Tools:
 | Tool | Image |
-| ---      | ---      |
+| ---      | :---:      |
 |   Jonard Large Gauge Wire Stripper	|	<img src="https://cdn.mscdirect.com/global/images/ProductImages/5945642-21.jpg"  width="125" height="125">  |
 |   TEMCO 5Ton Hydraulic Crimper	|	<img src="https://m.media-amazon.com/images/I/6109E1FSW7L.jpg"  width="125" height="125">  |
 |   Scissors	|	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg1bmqy8L8Xo20AKrT465ccJRt6xTOg9FZLA&s"  width="125" height="175">  |
