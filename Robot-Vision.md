@@ -133,5 +133,5 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 # Author
 ### Cameron Myhre
 - *Role:* Author and developer.
-- *Contact:* [Cameronmyhre@icloud.com](Cameronmyhre@icloud.com)
+- *Contact:* [Cameronmyhre@icloud.com](mailto:Cameronmyhre@icloud.com?subject=Question:)
 # References
