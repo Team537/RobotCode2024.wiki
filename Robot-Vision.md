@@ -120,9 +120,10 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 ```
 # Tips and Best Practices
 # Dependencies
-### Java
-- Version: 17+
-<font color="red"> Text </font>
+### PhotonVision
+- Version: 24.2.0+
+- VendorApp: `https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json`
+
 # Version History
 # Author
 # References
