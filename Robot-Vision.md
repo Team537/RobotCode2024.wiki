@@ -134,4 +134,13 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 ### Cameron Myhre
 - *Role:* Author and developer.
 - *Contact:* [Cameronmyhre@icloud.com](mailto:Cameronmyhre@icloud.com?subject=Question:)
+
 # References
+### Official Documentation
+- [Java Documentation](https://docs.oracle.com/en/java/)
+- [WPILib Documentation](https://docs.wpilib.org/en/stable/index.html)
+- [Photon Vision Documentation](https://docs.photonvision.org/en/latest/docs/description.html)
+- [Limelight Documentation](https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary)
+
+### Relevant Articles
+- 
