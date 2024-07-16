@@ -132,8 +132,8 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 # Version History
 # Author
 ### Cameron Myhre
-- *Role:* Author and developer.
-- *Contact:* [Cameronmyhre@icloud.com](mailto:Cameronmyhre@icloud.com?subject=Question:)
+- **Role:** Author and developer.
+- **Contact:** [Cameronmyhre@icloud.com](mailto:Cameronmyhre@icloud.com?subject=Question:)
 
 # References
 ### Official Documentation
@@ -143,4 +143,5 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 - [Limelight Documentation](https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary)
 
 ### Relevant Articles
-- 
+- [PhotonVisionCamera]()
+- [LimelightCamera]()
