@@ -142,6 +142,10 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 - [Photon Vision Documentation](https://docs.photonvision.org/en/latest/docs/description.html)
 - [Limelight Documentation](https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary)
 
+### Installation Guides
+- [Installing WPILib](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html)
+- [Installing Photon Vision](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html)
+
 ### Relevant Articles
 - [PhotonVisionCamera]()
 - [LimelightCamera]()
