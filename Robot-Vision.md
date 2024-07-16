@@ -89,13 +89,13 @@ This class has a private constructor that cannot be accessed by anything other t
 
 # Properties
 ### photonVisionCameras
-- **Access Modifier:** private
-- **Type:** ArrayList<PhotonVisionCamera>
+- **Access Modifier:** `private`
+- **Type:** `ArrayList<PhotonVisionCamera>`
 - **Descriptio:** An `ArrayList` that stores all of the `PhotonVisionCamera`s that this RobotVision manages.
 
 ### limelightCameras
-- **Access Modifier:** private
-- **Type:** ArrayList<LimelightCamera>
+- **Access Modifier:** `private`
+- **Type:** `ArrayList<LimelightCamera>`
 - **Descriptio:** An `ArrayList` that stores all of the `LimelightCamera`s that this RobotVision manages.
 
 # Example
