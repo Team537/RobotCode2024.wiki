@@ -120,6 +120,9 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 ```
 # Tips and Best Practices
 # Dependencies
+### Java
+- Version: 17+
+<p color="red"> Text </p>
 # Version History
 # Author
 # References
