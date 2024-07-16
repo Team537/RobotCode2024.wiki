@@ -131,4 +131,7 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 
 # Version History
 # Author
+### Cameron Myhre
+- *Role:* Author and developer.
+- *Contact:* [Cameronmyhre@icloud.com](Cameronmyhre@icloud.com)
 # References
