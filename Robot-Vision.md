@@ -111,14 +111,13 @@ colorCamera.setPipeline(VisionConstants.COLOR_CAMERA_PIPELINE)
 
 // Create a new RobotVision object to manage all of the above created cameras.
 RobotVision robotVision = new RobotVision.Builder()
-   .addLimelightCamera(blackAndWhiteCamera )
+   .addLimelightCamera(blackAndWhiteCamera)
    .addPhotonVisionCamera(colorCamera)
    .build();
 
 // Create a new Drive Subsystem and pass the RobotVision's "estimateRobotPose()" method so that the robot can account for the vision estimated position.
 private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVision::estimateRobotPose);
 ```
-# Tips and Best Practices
 # Dependencies
 ### WPILib
 - **Version:** 2024.3.2+
@@ -130,6 +129,20 @@ private final DriveSubsystem driveSubsystem = new DriveSubsystem(true, robotVisi
 - **Vendor App:** `https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json`
 
 # Version History
+## Overview
+This section provides a general overview of the history of changes made to this class. Each entry will include several details: a version number; the date that the changes were made — m/d/y; a summery of the changes; and a list of all of the changes made.
+
+### Version 1.0.0
+- **Release Date:** 02/17/24
+- **Summery:** Creation of this class.
+- **Details:**
+   - Created class with `estimateRobotPose()`, `getDistanceToTag(int id)`, `validatePhotonTrackedTarget(PhotonVisionCamera camera, int targetId)`, `snapshot(String cameraName)`, and `snapshotAll()` methods.
+
+## How to read version numbers
+We follow the Semantic Versioning (SemVer) for our version numbers. Each version number is in the following format: **`MAJOR.MINOR.PATCH`**.
+- **`MAJOR`** version increments indicate breaking changes.
+- **`MINOR`** version increments indicate the addition of new features in a backwards-compatible manner.
+- **`PATCH`** version increments indicate backwards-compatible bug fixes.
 # Author
 ### Cameron Myhre
 - **Role:** Author and developer.
