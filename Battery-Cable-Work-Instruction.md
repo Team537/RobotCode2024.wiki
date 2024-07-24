@@ -31,7 +31,8 @@
 |   5/32 ball end Hex Wrench	|	<img src="https://www.micro-tools.com/cdn/shop/products/b16509_248c7b5e-0068-46cc-8a2f-658d11e1d7ff_large.jpg?v=1684454956"  width="175" height="125">  |
 |   Large Gauge Wire Cutter	|	<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4gWahx3kKVFI5zf3NPZk4xbC41HR43VeEh8n3vCHRwqgjmNvdTnUSo4Az5Yu0dFGUI_i6nyycjpjhSyKjaoySards8dmkU0ACQmwTE3B4vba-0VsUc7PY1g&usqp=CAE"  width="125" height="125">  |
 
-<img src="https://drive.google.com/file/d/1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc/preview"  width="125" height="125">
+<img src="https://drive.google.com/file/d/1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc/preview"  width="125" height="125"></img>
+
 <iframe src="https://drive.google.com/file/d/1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc/preview" width="640" height="480" allow="autoplay"></iframe>
 # Instructions:
 ## Mies-en-plas (prep):
