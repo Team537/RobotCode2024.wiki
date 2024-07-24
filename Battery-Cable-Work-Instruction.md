@@ -32,7 +32,7 @@
 |   Large Gauge Wire Cutter	|	<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4gWahx3kKVFI5zf3NPZk4xbC41HR43VeEh8n3vCHRwqgjmNvdTnUSo4Az5Yu0dFGUI_i6nyycjpjhSyKjaoySards8dmkU0ACQmwTE3B4vba-0VsUc7PY1g&usqp=CAE"  width="125" height="125">  |
 
 <img src="https://drive.google.com/file/d/1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc/preview"  width="125" height="125">
-
+<iframe src="https://drive.google.com/file/d/1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc/preview" width="640" height="480" allow="autoplay"></iframe>
 # Instructions:
 ## Mies-en-plas (prep):
 1. Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
