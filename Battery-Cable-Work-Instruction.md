@@ -31,8 +31,9 @@
 |   5/32 ball end Hex Wrench	|	<img src="https://www.micro-tools.com/cdn/shop/products/b16509_248c7b5e-0068-46cc-8a2f-658d11e1d7ff_large.jpg?v=1684454956"  width="175" height="125">  |
 |   Large Gauge Wire Cutter	|	<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4gWahx3kKVFI5zf3NPZk4xbC41HR43VeEh8n3vCHRwqgjmNvdTnUSo4Az5Yu0dFGUI_i6nyycjpjhSyKjaoySards8dmkU0ACQmwTE3B4vba-0VsUc7PY1g&usqp=CAE"  width="125" height="125">  |
 
-<img src="https://drive.google.com/file/d/1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc/view&id=1PgRoojx-i7RfUo-eu0cLT3GGGwj-wtNc
+<img src="https://drive.google.com/drive-viewer/AKGpiha9_tmgJ-msiXlr3l52nwrH-0e_oQ2GmtOF5WlY7RBD5_HLsHZNgTx0D6pGIz_pwM4LOaUNwyET5DLBzm7bTTRB7zwv1Z3jKqE=s1600-rw-v1
 "  width="125" height="125">
+
 # Instructions:
 ## Mies-en-plas (prep):
 1. Cut an 8.75in length of 4AWG red and 4AWG black flexible battery cable using the Large Gauge Wire Cutter.
