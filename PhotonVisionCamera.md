@@ -5,12 +5,14 @@ Using the `PhotonVisionCamera` is incredibly easy. Firstly, create a `PhotonVisi
 ```java
 PhotonVisionCamera myCamera = new PhotonVisionCamera();
 ```
-After you write the above code, all that's left to do is fill in the object's parameters. This consists of providing 
+After you have something similar to the above code, all that's left to do is fill in the object's parameters. This consists of providing the camera's name, which is specified in the PhotonVision dashboard, and the camera's distance from the center of the robot, as a [Transform3D](). Once you fill in these parameters, your code should look similar to the below example:
 ```java
-PhotonVisionCamera myCamera = new PhotonVisionCamera(String cameraName, Transform3d cameraOffset);
+PhotonVisionCamera myCamera = new PhotonVisionCamera(Constants.CameraConstants.COLOR_CAMERA_NAME, Constants.CameraConstants.COLOR_CAMERA_OFFSET);
 ```
 
 # Constructor
+### 
+### 
 # Methods
 # Properties
 # Examples
